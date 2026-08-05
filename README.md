@@ -1,6 +1,5 @@
 # Leakage-Safe Tabular Regression with Nested Ensembles
 
-[![CI](https://github.com/gklrajan/leakage-safe-tabular-regression/actions/workflows/ci.yml/badge.svg)](https://github.com/gklrajan/leakage-safe-tabular-regression/actions/workflows/ci.yml)
 [![Python 3.11–3.13](https://img.shields.io/badge/Python-3.11%E2%80%933.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
