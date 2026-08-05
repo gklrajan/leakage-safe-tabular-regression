@@ -1,0 +1,81 @@
+{
+  "purpose": "Partition-stability check; parameters were selected on the baseline seed.",
+  "removed_outlier_ids": [
+    524,
+    1299
+  ],
+  "baseline": {
+    "seed": 42,
+    "xgboost_oof_rmse": 0.1122056044986462,
+    "elastic_net_oof_rmse": 0.1092921070065602,
+    "blend_cross_fitted_oof_rmse": 0.10740770297851365
+  },
+  "additional_seeds": [
+    {
+      "seed": 137,
+      "xgboost_oof_rmse": 0.11296833952172496,
+      "elastic_net_oof_rmse": 0.11104516073451431,
+      "blend_cross_fitted_oof_rmse": 0.1085297585652252,
+      "xgboost_fold_rmse": [
+        0.11432947377418577,
+        0.11793233304247386,
+        0.10503537529560295,
+        0.1040690964028427,
+        0.1223441828373431
+      ],
+      "xgboost_best_rounds": [
+        2597,
+        1086,
+        804,
+        904,
+        1704
+      ],
+      "elastic_net_params": {
+        "alpha": 0.0009,
+        "l1_ratio": 0.7
+      },
+      "final_xgboost_weight": 0.4295921803739025,
+      "cross_fitted_xgboost_weights": [
+        0.39632545363872285,
+        0.4200652430648064,
+        0.42825064535688573,
+        0.4567939586294398,
+        0.4465099844236798
+      ]
+    },
+    {
+      "seed": 2026,
+      "xgboost_oof_rmse": 0.11134382434588011,
+      "elastic_net_oof_rmse": 0.1076363941446356,
+      "blend_cross_fitted_oof_rmse": 0.10589053077856535,
+      "xgboost_fold_rmse": [
+        0.11168885757666193,
+        0.12024296104019978,
+        0.09761694787922444,
+        0.12461789042921409,
+        0.09999144314954869
+      ],
+      "xgboost_best_rounds": [
+        1004,
+        1522,
+        2185,
+        1933,
+        2310
+      ],
+      "elastic_net_params": {
+        "alpha": 0.0006,
+        "l1_ratio": 0.9
+      },
+      "final_xgboost_weight": 0.36087212048001716,
+      "cross_fitted_xgboost_weights": [
+        0.3603059058216531,
+        0.3539230608476198,
+        0.3556455555440276,
+        0.34237712718473756,
+        0.39170631560973096
+      ]
+    }
+  ],
+  "blend_rmse_mean_across_recorded_seeds": 0.10727599744076806,
+  "blend_rmse_std_across_recorded_seeds": 0.0010814775661023553
+}

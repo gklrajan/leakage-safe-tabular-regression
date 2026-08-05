@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title description">
+  <title id="title">Cross-validated model comparison</title>
+  <desc id="description">A dot plot comparing log-RMSE for four base regressors and two nested ensembles. Lower is better, and the four-model nested ensemble scores best at 0.107203.</desc>
+  <rect width="900" height="430" rx="18" fill="#ffffff"/>
+  <text x="42" y="42" fill="#172033" font-family="Arial, sans-serif" font-size="24" font-weight="700">Cross-validated model comparison</text>
+  <text x="42" y="68" fill="#667085" font-family="Arial, sans-serif" font-size="14">log-RMSE · lower is better</text>
+
+  <line x1="290" y1="92" x2="290" y2="374" stroke="#e4e7ec"/>
+  <line x1="430" y1="92" x2="430" y2="374" stroke="#e4e7ec"/>
+  <line x1="570" y1="92" x2="570" y2="374" stroke="#e4e7ec"/>
+  <line x1="710" y1="92" x2="710" y2="374" stroke="#e4e7ec"/>
+  <line x1="850" y1="92" x2="850" y2="374" stroke="#e4e7ec"/>
+
+  <g fill="#667085" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <text x="290" y="398">0.106</text>
+    <text x="430" y="398">0.108</text>
+    <text x="570" y="398">0.110</text>
+    <text x="710" y="398">0.112</text>
+    <text x="850" y="398">0.114</text>
+  </g>
+
+  <g fill="#344054" font-family="Arial, sans-serif" font-size="15" text-anchor="end">
+    <text x="262" y="119">XGBoost</text>
+    <text x="262" y="169">ElasticNet</text>
+    <text x="262" y="219">Kernel Ridge</text>
+    <text x="262" y="269">Huber boosting</text>
+    <text x="262" y="319">Nested 2-model</text>
+    <text x="262" y="369" font-weight="700">Nested 4-model</text>
+  </g>
+
+  <g stroke="#98a2b3" stroke-width="4" stroke-linecap="round">
+    <line x1="290" y1="114" x2="724" y2="114"/>
+    <line x1="290" y1="164" x2="520" y2="164"/>
+    <line x1="290" y1="214" x2="655" y2="214"/>
+    <line x1="290" y1="264" x2="824" y2="264"/>
+    <line x1="290" y1="314" x2="399" y2="314"/>
+  </g>
+  <line x1="290" y1="364" x2="374" y2="364" stroke="#12b76a" stroke-width="6" stroke-linecap="round"/>
+
+  <g fill="#475467">
+    <circle cx="724" cy="114" r="7"/>
+    <circle cx="520" cy="164" r="7"/>
+    <circle cx="655" cy="214" r="7"/>
+    <circle cx="824" cy="264" r="7"/>
+    <circle cx="399" cy="314" r="7"/>
+  </g>
+  <circle cx="374" cy="364" r="9" fill="#12b76a"/>
+
+  <g fill="#344054" font-family="Arial, sans-serif" font-size="13">
+    <text x="739" y="119">0.112206</text>
+    <text x="535" y="169">0.109292</text>
+    <text x="670" y="219">0.111214</text>
+    <text x="839" y="269">0.113632</text>
+    <text x="414" y="319">0.107556</text>
+    <text x="389" y="369" fill="#067647" font-weight="700">0.107203</text>
+  </g>
+</svg>
