@@ -1,0 +1,10 @@
+# Optional, isolated environment for Google's non-commercial TabFM checkpoint.
+# The source is pinned to the exact official commit used for the saved benchmark.
+tabfm[pytorch] @ git+https://github.com/google-research/tabfm.git@b15593e4c1111ddb5f4f30dd2957df2edbaa04ca
+
+# TabFM 1.0.1's current PyTorch-only import path needs the release-lock version.
+jaxtyping==0.2.25
+
+# Required by Hugging Face's local .safetensors checkpoint loader but omitted
+# from TabFM's current PyTorch extras.
+safetensors==0.6.2
