@@ -44,3 +44,18 @@ def test_engineered_aggregates_and_flags() -> None:
 def test_feature_engineering_does_not_keep_target() -> None:
     raw = pd.DataFrame({"SalePrice": [100_000], "YrSold": [2010], "YearBuilt": [2000]})
     assert "SalePrice" not in engineer_features(raw)
+
+
+def test_missing_garage_year_stays_nan_instead_of_two_thousand_years() -> None:
+    raw = pd.DataFrame(
+        {
+            "YrSold": [2010, 2008],
+            "YearBuilt": [2000, 1995],
+            "YearRemodAdd": [2000, 1995],
+            "GarageYrBlt": [2000.0, np.nan],
+            "GarageArea": [400.0, 0.0],
+        }
+    )
+    result = engineer_features(raw)
+    assert result.loc[0, "GarageAgeAtSale"] == 10.0
+    assert np.isnan(result.loc[1, "GarageAgeAtSale"])

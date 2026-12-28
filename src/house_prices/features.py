@@ -103,9 +103,15 @@ def engineer_features(raw: pd.DataFrame) -> pd.DataFrame:
     year_sold = _numeric(frame, "YrSold")
     year_built = _numeric(frame, "YearBuilt")
     year_remodeled = _numeric(frame, "YearRemodAdd")
-    garage_year = _numeric(frame, "GarageYrBlt")
+    garage_year = (
+        pd.to_numeric(frame["GarageYrBlt"], errors="coerce")
+        if "GarageYrBlt" in frame
+        else pd.Series(np.nan, index=frame.index)
+    )
     frame["HouseAgeAtSale"] = (year_sold - year_built).clip(lower=0)
     frame["YearsSinceRemodel"] = (year_sold - year_remodeled).clip(lower=0)
+    # Preserve NaN when GarageYrBlt is missing so fold-contained imputation
+    # handles garage-less houses instead of creating ~2000-year ages.
     frame["GarageAgeAtSale"] = (year_sold - garage_year).clip(lower=0)
     frame["IsRemodeled"] = (year_remodeled != year_built).astype(np.int8)
 
